@@ -1,0 +1,5 @@
+{
+  "A1_Astrocyte": ["C3", "Serping1", "S100a10", "Gbp2", "Fbln5"],
+  "A2_Astrocyte": ["Ptx3", "S100a10", "Sphk1", "Cd14", "Tm4sf1"],
+  "Homeostatic_Microglia": ["Cx3cr1", "P2ry12", "Tmem119", "Hexb"]
+}
