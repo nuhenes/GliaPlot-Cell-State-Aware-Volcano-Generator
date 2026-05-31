@@ -15,6 +15,17 @@ Unlike standard plotting libraries, GliaPlot features embedded, literature-based
 - **Publication-Ready Exports:** Click the "Download plot as a png" button directly inside the HTML report to instantly get 300 DPI high-resolution figures for your paper.
 - **Highlight Mode:** Automatically labels text for highlighted states so that genes are clearly readable on exported static PNGs without overlapping issues.
 
+## Dashboard Examples
+
+### 1. Cell-State Aware Volcano Plot
+![Volcano Plot](assets/volcano_plot.png)
+
+### 2. MA Plot (LogRatio vs Mean Average)
+![MA Plot](assets/ma_plot.png)
+
+### 3. Lollipop Chart (Feature LogFC Comparison)
+![Lollipop Chart](assets/lollipop_chart.png)
+
 ## Installation
 Requires Python 3.8 or higher.
 
